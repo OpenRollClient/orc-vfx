@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "orc-vfx",
+  "title": "VFX",
+  "kind": "project",
+  "repository": "https://github.com/OpenRollClient/orc-vfx",
+  "status": "awaiting-assets",
+  "release": null,
+  "relatedProjects": [
+    "https://github.com/OpenRollClient/orc-content-package-vfxs"
+  ],
+  "assets": []
+}
